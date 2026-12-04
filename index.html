@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="author" content="Moazzam Ali" />
+
+    <title>Moazzam Ali Portfolio</title>
+		
+    <link rel="stylesheet" href="./style.css">
+		<script src="./app.js" defer></script>
+	</head>
+
+	<body>
+		<h1 id="heading">Portfolio.</h1>
+
+		<!----------------Introduction section--------------->
+		<header id="profile-header">
+			<img
+				src="profile-img.jpg"
+				alt="a portrait of headshot of a man"
+				title="Profile picture"
+				class="profile-image"/>
+			
+			<h2>Introduction</h2>
+			<p class="intro-description">
+				My name is <strong>Moazzam Ali</strong>. I am developing web apps. I am
+				using <mark>HTML</mark>, <mark>CSS</mark> and<mark>JS</mark>
+				languages. I love solving problems through critical thinking. I have a
+				curious mind which is always seeking answers to a lot of questions. My
+				goal is not to be just a coder but a
+				<em>Software Engineer.</em>
+			</p>
+			
+		</header>
+
+		<!--------------About section------------------>
+		<main>
+			<section id="about-section">
+				<h2>About</h2>
+				<div class="profile-info">
+					<h3>Profile Information</h3>
+					
+					<ul class="list-items">
+						<li class="name"></li>
+						<li class="role"></li>
+						<li class="skills"></li>
+						<li class="experience"></li>
+						<li class="experience-level"></li>
+						<li class="email"></li>
+					</ul>
+				</div>
+
+				<div>
+					<h3>Skills</h3>
+					
+					<ul class="list-items soft-skills">
+					</ul>
+				</div>
+
+				<div>
+					<p id="strong-skills"></p>
+					<p id="top-skill-score"></p>
+					<p id="total-score"></p>
+					<input type="text" id="skill-search" placeholder="Type a skill to find score..." />
+					<p id="skill-result"></p>
+				</div>
+				<div>
+					<h3>Projects</h3>
+					
+					<ul class="list-items projects-list"></ul>
+				</div>
+
+				<div>
+					<h3>Education</h3>
+					
+					<ul class="list-items edu-list"></ul>
+				</div>
+
+				<hr />
+			</section>
+
+			<!------------Useful links section------------->
+			<section id="useful-links">
+				<h2>Useful Links</h2>
+				<a href="https://www.linkedin.com" target="_blank">LinkedIn</a>&emsp;
+				<a href="https://www.facebook.com" target="_blank">Facebook</a>&emsp;
+				<a href="https://www.instagram.com" target="_blank">Instagram</a>
+				<hr />
+			</section>
+
+			<!---------------Contact form section-------------------->
+			<section id="contact-section">
+				<h2>Contact Me</h2>
+
+				<form action="#" class="contact-form" method="post">
+					<label for="full-name">Full Name</label>
+					<input
+						type="text"
+						id="full-name"
+						name="full_name"
+						placeholder="Your name"
+						required/>
+
+					<label for="email">Email</label>
+					<input
+						type="email"
+						id="email"
+						name="email"
+						placeholder="youremail@email.com"
+						required/>
+
+					<label for="password">Password</label>
+					<input type="password" id="password" name="password" required />
+
+					<label for="date">Date</label>
+					<input type="date" id="date" name="date" min="2026-10-31" />
+
+					<label for="age">Age</label>
+					<input
+						type="number"
+						id="age"
+						name="age"
+						placeholder="eg: 48"
+						min="18"
+						max="60"
+						step="1"/>
+
+					<p></p>
+					<fieldset>
+						<legend> Gender  </legend>
+
+						<label for="male" class="inline-label">Male</label>
+						<input type="radio" id="male" name="gender" value="Male" />
+						<label for="female" class="inline-label">Female</label>
+						<input type="radio" id="female" name="gender" value="Female" />
+
+					</fieldset>
+					
+					<fieldset>
+						<legend>Interests </legend>
+
+						<label for="frontend" class="inline-label">Frontend Development</label>
+						<input
+							type="checkbox"
+							id="frontend"
+							name="interest"
+							value="frontend development"/>
+
+						<label for="backend" class="inline-label">Backend Development</label>
+						<input
+							type="checkbox"
+							id="backend"
+							name="interest"
+							value="backend development"/>
+
+						<label for="responsive" class="inline-label">Responsive Design</label>
+						<input
+							type="checkbox"
+							id="responsive"
+							name="interest"
+							value="responsive design"
+							checked/>
+
+						<label for="marketing" class="inline-label">Digital Marketing</label>
+						<input
+							type="checkbox"
+							id="marketing"
+							name="interest"
+							value="digital marketing"
+							disabled/>
+					</fieldset>
+						
+
+					<label for="message">Message</label>
+					<textarea
+						id="message"
+						name="message"
+						class="message-area"
+						rows="6"
+						placeholder="type your message here"
+					></textarea>
+
+					<button type="submit" value="submit">Submit</button>
+					<button type="reset" value="reset">Reset</button>
+				</form>
+			</section>
+			<p id="error-msg"></p>
+		</main>
+	</body>
+</html>

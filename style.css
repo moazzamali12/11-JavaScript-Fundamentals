@@ -1,0 +1,201 @@
+/* || ------------------General Styles--------------------- */
+@font-face {
+  font-family: "BebasNeue";
+  src: url(./BebasNeue-Regular.ttf);
+}
+html {
+  font-size: 16px;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: #f1efe6;
+  color: #121111;
+}
+
+main, header {
+  width: 80vw;
+  margin: 0 auto;
+}
+
+h1, h2, h3 {
+  text-transform: capitalize;
+  line-height: 1.3;
+  color: #032e17;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 + p {
+  margin-top: 0.25rem;
+}
+
+h2 ~ p {
+  color: #131313;
+}
+
+p {
+  line-height: 1.6;
+}
+
+a {
+  color: #032e17;
+  cursor: pointer;
+}
+
+a:visited {
+  color: #870296;
+}
+
+a:focus {
+  color: #121111;
+}
+
+a:hover {
+  color: #121111;
+}
+
+a:active {
+  text-decoration: underline;
+  background-color: lightgray;
+}
+
+li {
+  padding-left: 10px;
+  margin-bottom: 5px;
+  margin-left: 25px;
+}
+ul.list-items {
+  list-style-image: url(./arrow-icon.png);
+  list-style-type: square;
+  list-style-position: outside;
+}
+
+button {
+  font-weight: 600;
+  border-radius: 5px;
+  border: none;
+  padding: 1em 2em;
+  margin-right: 15px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+  background-color: #032e17; 
+  color: white;
+}
+
+
+/* || ---------------------Header Styles-------------------- */
+#profile-header {
+  background-image: linear-gradient(to right, #c2ffe0, #037639);
+  padding: 15px;
+}
+#profile-header > h2 {
+  letter-spacing: 0.7px;
+}
+.profile-image {
+  width: 13vw;
+  border-radius: 5px;
+  border: 3px solid #000000;
+
+}
+#heading {
+  font-family: "BebasNeue";
+  letter-spacing: 6px;
+  font-size: 3rem;
+  background: #03763900 url(./portfolio-icon.png) no-repeat right;
+  width: 82vw;
+  /* height: 10vh; */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  margin: 0 auto;
+  
+}
+#profile-header p {
+  margin-bottom: 1rem;
+}
+
+.intro-description {
+  margin: 0;
+  color: #032e17;
+}
+/* Specificity example 1: #profile-header p beats .intro-decription because it has higher specificity because IDs outrank classes and elements */
+
+/* Specificity & inheritance example 2: ul.list-items li inherits color from body; .intro-description overrides it */
+
+/* || ---------------------Contact Form -------------------- */
+
+.contact-form {
+  background-image: url(./pencil-icon.png);
+  background-repeat: repeat-y;
+  background-position: right top;
+  background-attachment: scroll;
+  padding: 10px;
+}
+
+label {
+  display: block;
+}
+input, fieldset {
+  width: 50%;
+  padding: 0.6rem 0.75rem;
+  margin: 5px 0 15px 0;
+  border-radius: 5px;
+  border: 1px solid #032e17;
+  box-sizing: border-box;
+}
+
+legend {
+  padding: 0 5px;
+  margin: 0;
+}
+input:focus , textarea:focus {
+  outline-offset: 1px;
+  border-left: 10px solid #032e17;
+}
+
+input[type="radio"]:focus-visible , input[type="checkbox"]:focus-visible {
+  outline: 2px dotted #032e17;
+  outline-offset: 1px;
+}
+
+input[type="radio"] {
+  width: auto;
+  margin: 0 0.5rem 0 0;
+}
+
+input[type="checkbox"] {
+  accent-color: #ffffff;
+  width: auto;
+  margin: 0 0.5rem 0 0;
+}
+
+.inline-label {
+  display: inline;
+}
+
+textarea {
+  display: block;
+  width: 50%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #032e17;
+  box-sizing: border-box;
+}
+
+button[type="submit"] {
+  background-color: #032e17;
+  color: white;
+}
+
+button[type="reset"] {
+  background-color: lightgray;
+  color: #000000;
+}
+
